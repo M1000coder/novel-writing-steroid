@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Words remaining",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Target words",
+    "default": 90000.0
+   },
+   {
+    "label": "Words written",
+    "default": 38500.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Days to finish draft",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Words remaining",
+    "default": 51500.0
+   },
+   {
+    "label": "Words per day",
+    "default": 850.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Average chapter length",
+  "unit": "words/chapter",
+  "fields": [
+   {
+    "label": "Total words",
+    "default": 90000.0
+   },
+   {
+    "label": "Chapters",
+    "default": 28.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Reading time",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 90000.0
+   },
+   {
+    "label": "Reading speed (words/min)",
+    "default": 230.0
+   }
+  ],
+  "expr": "a/b/60"
+ },
+ {
+  "name": "Pages estimate",
+  "unit": "pages",
+  "fields": [
+   {
+    "label": "Words",
+    "default": 90000.0
+   },
+   {
+    "label": "Words per page",
+    "default": 280.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Dialogue share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Dialogue words",
+    "default": 27000.0
+   },
+   {
+    "label": "Total words",
+    "default": 90000.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Average scene length",
+  "unit": "words/scene",
+  "fields": [
+   {
+    "label": "Words written",
+    "default": 38500.0
+   },
+   {
+    "label": "Scenes",
+    "default": 62.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Revision time",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Pages",
+    "default": 320.0
+   },
+   {
+    "label": "Pages per hour",
+    "default": 12.0
+   },
+   {
+    "label": "Passes",
+    "default": 2.0
+   }
+  ],
+  "expr": "a/b*c"
+ },
+ {
+  "name": "Writing speed",
+  "unit": "words/hour",
+  "fields": [
+   {
+    "label": "Words in session",
+    "default": 850.0
+   },
+   {
+    "label": "Session (minutes)",
+    "default": 60.0
+   }
+  ],
+  "expr": "a/b*60"
+ },
+ {
+  "name": "Weekly word goal",
+  "unit": "words/week",
+  "fields": [
+   {
+    "label": "Words per day",
+    "default": 850.0
+   },
+   {
+    "label": "Writing days",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Appearances per chapter",
+  "unit": "per chapter",
+  "fields": [
+   {
+    "label": "Character appearances",
+    "default": 140.0
+   },
+   {
+    "label": "Chapters",
+    "default": 28.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Draft completion",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Words written",
+    "default": 38500.0
+   },
+   {
+    "label": "Target words",
+    "default": 90000.0
+   }
+  ],
+  "expr": "a/b*100"
+ }
+]
